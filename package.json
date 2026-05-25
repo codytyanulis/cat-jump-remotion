@@ -5,7 +5,8 @@
   "scripts": {
     "start": "npx remotion studio",
     "build": "npx remotion render CatJump out/cat-jump.mp4",
-    "render": "npx remotion render CatJump out/cat-jump.mp4 --codec h264"
+    "render": "npx remotion render CatJump out/cat-jump.mp4 --codec h264",
+    "render:square": "npx remotion render CatJumpSquare out/cat-jump-square.mp4"
   },
   "dependencies": {
     "remotion": "^4.0.0",
